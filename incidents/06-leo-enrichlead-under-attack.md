@@ -37,4 +37,4 @@ Spec that covers these rules: [Paid SaaS subscription](../templates/01-paid-saas
 
 [← Previous incident](05-reddit-63-vibe-coding-failures.md) · [Back to the README](../README.md) · [Next incident →](07-reddit-frontend-api-key-surprise-bill.md)
 
-Want a `SPEC.md` with the access rules for your own app already written out? The free generator at [spec.kalvark.com](https://spec.kalvark.com/?lang=en) needs no login. For all 47 checks and copy-paste SQL and webhook fixes, see the [US$9 Fix Kit](https://spec.kalvark.com/?lang=en#kit).
+Want a `SPEC.md` with the access rules for your own app already written out? The free generator at [spec.kalvark.com](https://spec.kalvark.com/?lang=en) needs no login. For 55 checks, one prompt, see the [US$9 Fix Kit](https://spec.kalvark.com/?lang=en#kit): paste one master prompt into your AI coding tool and get a read-only audit report that marks every check PASS, FAIL, N/A or NEEDS REVIEW, with evidence and fixes.

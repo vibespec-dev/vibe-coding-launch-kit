@@ -62,6 +62,6 @@ Have a real launch story, or a `SPEC.md` template for another kind of app? See [
 
 ---
 
-Want every check in one place? The [VibeSpec Pre-Launch Security & Billing Fix Kit](https://spec.kalvark.com/?lang=en#kit) is US$9 one-time: 47 checks plus copy-paste Supabase RLS SQL and webhook fix scripts, as an instant digital download. The [free generator](https://spec.kalvark.com/?lang=en) needs no login.
+Want every check in one place? The [VibeSpec Pre-Launch Security & Billing Fix Kit](https://spec.kalvark.com/?lang=en#kit) is US$9 one-time, as an instant digital download: 55 checks, one prompt. Paste one master prompt into your AI coding tool and get a read-only audit report that marks every check PASS, FAIL, N/A or NEEDS REVIEW, with evidence and fixes. It also includes copy-paste Supabase RLS SQL and webhook fix scripts. The [free generator](https://spec.kalvark.com/?lang=en) needs no login.
 
 Questions: spec@kalvark.com · [@vibespec_dev](https://x.com/vibespec_dev)

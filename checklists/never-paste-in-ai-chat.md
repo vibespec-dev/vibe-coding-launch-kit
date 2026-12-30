@@ -58,6 +58,6 @@ Deleting the key from the chat is not enough. If a copy was made, the key has to
 ---
 
 Generate a custom `SPEC.md` and Supabase RLS draft for your stack (free, no login): [spec.kalvark.com](https://spec.kalvark.com/?lang=en).
-Need all 47 pre-launch checks plus copy-paste SQL RLS and webhook fix scripts? [VibeSpec Pre-Launch Security & Billing Fix Kit](https://spec.kalvark.com/?lang=en#kit) (US$9 one-time, instant download).
+Need all 55 pre-launch checks in one prompt? [VibeSpec Pre-Launch Security & Billing Fix Kit](https://spec.kalvark.com/?lang=en#kit) (US$9 one-time, instant download): paste one master prompt into your AI coding tool and get a read-only audit report that marks every check PASS, FAIL, N/A or NEEDS REVIEW, with evidence and fixes.
 
 [Back to the README](../README.md) · [10-minute pre-launch check](10-minute-launch-check.md)

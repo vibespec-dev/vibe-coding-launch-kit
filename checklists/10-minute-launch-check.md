@@ -78,4 +78,4 @@ In Supabase, also check the webhook's recent deliveries. Repeated `401` response
 [Back to the README](../README.md) · [Never paste in AI chat](never-paste-in-ai-chat.md)
 
 Want a `SPEC.md` with these rules written for your own app? Try the free generator at [spec.kalvark.com](https://spec.kalvark.com/?lang=en). No login required.
-For all 47 checks plus copy-paste SQL RLS and webhook fix scripts, see the [VibeSpec Pre-Launch Security & Billing Fix Kit](https://spec.kalvark.com/?lang=en#kit) (US$9 one-time).
+For 55 checks, one prompt, see the [VibeSpec Pre-Launch Security & Billing Fix Kit](https://spec.kalvark.com/?lang=en#kit) (US$9 one-time): paste one master prompt into your AI coding tool and get a read-only audit report that marks every check PASS, FAIL, N/A or NEEDS REVIEW, with evidence and fixes.
